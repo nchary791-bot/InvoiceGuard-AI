@@ -116,7 +116,7 @@ InvoiceGuard/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/nchary791-bot/InvoiceGuard-AI.git
 cd InvoiceGuard
 ```
 
